@@ -1,0 +1,11 @@
+[tools]
+python = "3.14"
+uv = "latest"
+
+[tasks.start]
+description = "Start polling"
+run = "uv run red.py"
+
+[tasks.format]
+description = "Format the result"
+run = "uvx ruff format red.py"

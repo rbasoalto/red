@@ -1,0 +1,14 @@
+[project]
+name = "red"
+version = "0.1.0"
+requires-python = ">=3.14"
+dependencies = [
+    "aiodns>=3.5.0",
+    "httpx>=0.28.1",
+    "pydantic>=2.12.3",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.14.1",
+]
